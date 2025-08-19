@@ -1,0 +1,10 @@
+bin/
+obj/
+
+# Local settings and test output: never commit
+.env
+trace/
+videos/
+TestResults/
+.vs/
+*.user
